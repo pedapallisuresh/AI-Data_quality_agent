@@ -1,5 +1,5 @@
-# ai_data_quality_agent
-🤖 AI Data Quality Agent
+# data_quality_agent
+Data Quality Agent
 
 An intelligent Streamlit application designed to automatically analyze, score, and clean datasets. It supports both local file uploads (CSV/XLSX) and direct integration with Google Cloud Storage (GCS).
 
